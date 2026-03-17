@@ -1,0 +1,20 @@
+# ============================================================
+# GMAO AGRO — PowerSync sync rules
+# Documentación: https://docs.powersync.com/usage/sync-rules
+#
+# Estrategia: bucket global (sin autenticación por usuario).
+# Todos los dispositivos sincronizan todas las filas.
+# ============================================================
+
+bucket_definitions:
+  global:
+    data:
+      - SELECT * FROM areas
+      - SELECT * FROM asset_categories
+      - SELECT * FROM users
+      - SELECT * FROM assets
+      - SELECT * FROM maintenance_plans
+      - SELECT * FROM plan_assets
+      - SELECT * FROM maintenance_tasks
+      - SELECT * FROM incidents
+      - SELECT * FROM maintenance_logs

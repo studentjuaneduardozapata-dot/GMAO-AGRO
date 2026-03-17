@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun create:*)",
+      "Bash(bun install:*)",
+      "Bash(bun add:*)",
+      "Bash(bunx tsc:*)",
+      "Bash(bunx shadcn@latest add dropdown-menu)",
+      "Bash(node -e \"const {column, ColumnType} = require\\(''./node_modules/@powersync/web/lib/src/index.js''\\); console.log\\(''column type:'', typeof column\\); console.log\\(''column:'', JSON.stringify\\(column\\)\\); console.log\\(''ColumnType:'', JSON.stringify\\(ColumnType\\)\\);\")",
+      "Bash(node -e \"const {column, Table, Schema} = require\\(''./node_modules/@powersync/web/lib/src/index.js''\\); console.log\\(''column.text:'', JSON.stringify\\(column.text\\)\\); try { const t = new Table\\({ name: column.text, sort_order: column.integer }\\); console.log\\(''Table created:'', t\\); } catch\\(e\\) { console.log\\(''Table error:'', e.message\\); }\")",
+      "Bash(node -e \"const ps = require\\(''./node_modules/@powersync/web/lib/src/index.js''\\); const {PowerSyncDatabase} = ps; console.log\\(''watch exists:'', typeof PowerSyncDatabase.prototype?.watch\\);\")"
+    ]
+  }
+}
